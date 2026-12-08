@@ -1,0 +1,209 @@
+body {
+    background-color: aliceblue;
+    color: #333;
+    margin: 12px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    position: fixed; /*element tu tak gerak ke bawah even scroll*/
+    padding-top: 30px;
+    top: 10px;
+    left: 10px;
+    width: 180px;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    background-color: lightgray;
+}
+
+.nav a {
+    padding: 15px 12px;
+    text-decoration: none;
+    color: black;
+    display: block; /*element ada dekat baris berasingan*/
+    transition: 0.2s;
+}
+
+.nav a:hover {
+    background-color: #4a4a6a;
+    border-radius: 8px;
+}
+
+section:not(.nav) {
+    margin-left: 200px;
+    padding: 20px;
+}
+
+#home {
+    display: flex;
+    background-image: url(coding.jpg);
+    background-size: cover; /*gambar memenuhi kotak*/
+    background-position: center; /* letkkan bahagian tengah gambar*/
+    align-items: center; /*tulisan ke tengah*/
+    justify-content: center; /*duduk tengah tengah*/
+}
+
+
+#home div {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 25px 35px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+#about {
+    display: flex;
+    justify-content: center; /*letak element kat tengah*/
+}
+
+.profile_card {
+
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    /*0 bayang kiri kanan
+      4px bayang gerak ke bawah
+      10px tahap blur
+      0.15 = jelas tak jelas*/
+    text-align: justify;
+    max-width: 450px;
+    padding: 30px;
+}
+
+.profile_card > img { /*> pilih gambar yang berada terus dalam dalam profile_card*/
+    width: auto;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.profile_card div img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    margin: 10px 5px 0 5px;
+}
+
+#gallery {
+    text-align: center;
+}
+
+.automatic_slideshow {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.myslides {
+    display: none; /*sorok gambar dulu*/
+}
+
+.myslides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /*elakkan gambar penyet*/
+    border-radius: 12px;
+}
+
+#login {
+    background-image: url(login.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center; /*letak anak element dalam bekas pastu centre kan*/
+    /*margin: 0 auto = letak leemn tu sendiri kat tengah*/
+}
+
+#login form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 350px;
+    width: 100%;
+}
+
+#login input {
+    width: 100%;
+    padding: 8px;
+    background-color: #1e1e2f;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer; /*tukar curson jadi tangan*/
+}
+
+#login button {
+    padding: 10px;
+    background-color: #1e1e2f;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    justify-content: center;
+    display: block; /*baris sendiri*/
+    margin: 0 auto; /*letak gambar tengah tengah*/
+}
+
+.progress_container {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    overflow: hidden;
+ }
+
+.progress_bar {
+    height: 25px;
+    line-height: 25px;
+    color: white;
+    text-align: right;
+    padding-right: 10px;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+#htmlBar { 
+    width: 85%; 
+    background-color: #4CAF50; 
+}
+
+#cssBar  { 
+    width: 70%; 
+    background-color: #2196F3; 
+}
+
+#jsbar   { 
+    width: 50%; 
+    background-color: #ff9800; 
+}
+
+.collapsible_btn {
+    background-color: #1e1e2f;
+    color: white;
+    cursor: pointer;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.collapsible_btn:hover, .active {
+    background-color: green;
+}
+
+.collapsible_content {
+    padding: 15px;
+    display: none; /* Sorok isi kandungan dahulu */
+    background-color: #e9e9f0;
+    border-radius: 0 0 8px 8px;
+}
+
+
+

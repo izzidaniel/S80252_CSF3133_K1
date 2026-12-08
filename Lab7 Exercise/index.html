@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#login">Login</a>
+        <a href="#Progress_bar">Progress bar</a>
+        <a href="#collapsible_content">Collecsible function</a>
+    </section>
+    <br><br>
+
+    <section id="login">
+        <form action="#" method="post">
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="name">
+            <br><br>
+
+            <label for="email">Email: </label>
+            <input type="email" id="email" name="email">
+            <br><br>
+
+            <button type="submit">submit</button>
+        </form>
+    </section>
+    <br><br>
+
+    <section id="home">
+        <div>
+            <h1>Hai, my name is Proff Madya Ts Dr Wan Ahmad Izzi Daniel</h1>
+            <p id="homes">Whatever we do, we do our best, dont just becouse small thing you sacrefice all your dream</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="profile_card">
+            <img src="aboutme.webp" alt="about me">
+            <h2>This is all about me</h2>
+            <p>I like playing badmindton when i was in hight scholl</p>
+            <p>My hobby is making coding and try learn making coding without use AI</p>
+            <p>Beside making coding, i try to learn another soft skill like communication, join any event that can improve my soft skill </p>
+
+            <div>
+                <a href="#"><img src="instagram.jpg" alt="instagram" width="25"></a>
+                <a href="#"><img src="facebook.jpg" alt="facebook" width="25"></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>My Gallery</h2>
+
+        <div class="automatic_slideshow">
+
+            <div class="myslides">
+                <img src="image1.avif" alt="image1">
+            </div>
+
+            <div class="myslides">
+                <img src="image2.avif" alt="image2">
+            </div>
+
+            <div class="myslides">
+                <img src="image3.jpg" alt="image3">
+            </div>
+
+        </div>
+    </section>
+
+    <section id="Progress_bar">
+        <h2>My progress</h2>
+
+        <p>HTML</p>
+        <div class="progress_container">
+            <div class="progress_bar" id="htmlBar">85%</div>
+        </div>
+
+        <p>CSS</p>
+        <div class="progress_container">
+            <div class="progress_bar" id="cssBar">70%</div>
+        </div>
+
+        <p>javascript</p>
+        <div class="progress_container">
+            <div class="progress_bar" id="jsbar">50%</div>
+        </div>
+    </section>
+
+    <!-- buat code untuk buka bahagian website yang bila user click, dia tunjuk -->
+    <section id="collapsible_content">
+        <h2>More Information</h2>
+        <button type="button" class="collapsible_btn">Click to view my achievement</button>
+
+        <div class="collapsible_content">
+            <p>Actively practicing web development without AI and joining events to improve communication skills.</p>
+        </div>
+    </section>
+    <script src="scripts.js"></script>
+</body>
+</html>
