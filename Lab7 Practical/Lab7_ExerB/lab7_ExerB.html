@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Sambung fail CSS luar -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!-- Menu navigasi sisi kat sebelah kiri -->
+    <nav class="sidenav">
+        <a href="#About">About</a>
+        <a href="#Coach">Coach</a>
+        <a href="#Join">Join</a>
+    </nav>
+
+    <!-- Kandungan utama halaman -->
+    <div class="main-content">
+        <!-- Banner gambar dengan tulisan transparent kat tengah -->
+        <header class="banner">
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Healthier Campus</p>
+            </div>
+        </header>
+
+        <!-- Bahagian pengenalan kelab (About) -->
+        <section id="About" class="section-box">
+            <h2>About KampusFit</h2>
+            <p>KampusFit is a student-led fitness club dedicated to promoting an active lifestyle on campus through weekly group workouts, running sessions, and wellness workshops.</p>
+        </section>
+
+        <!-- Bahagian profile card untuk Coach -->
+        <section id="Coach" class="section-box">
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+                <img src="kampusfit.jpg" alt="Coach Amirul Hakim" class="coach-img">
+                <h3>Amirul Hakim</h3>
+                <p class="coach-title">Head Fitness &amp; Conditioning Coach</p>
+                <p class="coach-desc">Certified personal trainer with 5 years of experience helping university students build strength, endurance, and healthy habits.</p>
+
+                <!-- Link media sosial -->
+                <div class="social_link">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+                </div>
+
+                <!-- Butang Contact -->
+                <button type="button" class="contact-btn" id="contactBtn">Contact</button>
+            </div>
+        </section>
+
+        <!-- Bahagian borang pendaftaran atas gambar & progress bar -->
+        <section id="Join" class="join-section">
+            <div class="form-overlay">
+                <h2>Join KampusFit</h2>
+
+                <!-- Progress bar kemajuan borang -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="formProgress">0%</div>
+                </div>
+                <p id="formMessage"></p>
+
+                <!-- Borang daftar ahli baru -->
+                <form action="#" method="post" id="signupForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" class="form-field" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" class="form-field" required>
+
+                    <label for="phone">Phone number:</label>
+                    <input type="tel" id="phone" name="phone" class="form-field" required>
+
+                    <label for="activity">Preferred activity:</label>
+                    <select id="activity" name="activity" class="form-field" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="cardio">Cardio &amp; HIIT</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="yoga">Yoga &amp; Flexibility</option>
+                        <option value="running">Campus Running Club</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Join Now</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sambung fail JavaScript luar -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

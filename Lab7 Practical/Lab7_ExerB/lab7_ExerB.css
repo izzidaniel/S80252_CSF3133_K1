@@ -1,0 +1,258 @@
+/* Bagi smooth bila klik link kat menu tepi */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Menu tepi yang melekat kat kiri */
+.sidenav {
+    height: 100%;
+    width: 160px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1565c0;
+    padding-top: 20px;
+}
+
+.sidenav a {
+    padding: 12px 16px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+    display: block;
+    transition: background-color 0.5s;
+}
+
+.sidenav a:hover {
+    background-color: #0d47a1;
+}
+
+/* Tolak content ke kanan supaya tak kena tutup dengan menu tepi */
+.main-content {
+    margin-left: 160px;
+}
+
+/* Banner gambar dengan tulisan transparent kat tengah */
+.banner {
+    background-image: url("banner-fit.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-text {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 16px 32px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.section-box {
+    padding: 30px 25px;
+}
+
+/* Kotak profile card untuk coach */
+.profile-card {
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Gambar coach bentuk bulat */
+.coach-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #1e88e5;
+    margin-bottom: 12px;
+}
+
+.coach-title {
+    color: #1e88e5;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0 0 12px;
+}
+
+.coach-desc {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.social_link {
+    margin-bottom: 18px;
+}
+
+.social_link a {
+    display: inline-block;
+    margin: 0 8px;
+    text-decoration: none;
+    color: #1e88e5;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.social_link a:hover {
+    text-decoration: underline;
+}
+
+.contact-btn {
+    width: 100%;
+    padding: 10px 0;
+    background-color: #1e88e5;
+    color: #ffffff;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-btn:hover {
+    background-color: #1565c0;
+}
+
+/* Bahagian form pendaftaran atas gambar */
+.join-section {
+    background-image: url("join.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+}
+
+.form-overlay {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.form-overlay h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.form-overlay label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.form-overlay input,
+.form-overlay select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: blue;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: blue;
+}
+
+/* Bar kemajuan form */
+.progress-container {
+    background-color: #e0e0e0;
+    height: 22px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    background-color: #4caf50;
+    height: 100%;
+    width: 0%;
+    color: white;
+    text-align: center;
+    line-height: 22px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: width 0.3s;
+}
+
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+    color: #2e7d32;
+    margin: 4px 0 10px;
+}
+
+/* Bagi form senang baca bila skrin kecil (bawah 768px) */
+@media screen and (max-width: 767px) {
+    .sidenav {
+        width: 110px;
+    }
+
+    .main-content {
+        margin-left: 110px;
+    }
+
+    .join-section {
+        padding: 25px 10px;
+    }
+
+    .form-overlay {
+        width: 95%;
+        padding: 18px;
+        background-color: rgba(255, 255, 255, 0.97);
+    }
+
+    .form-overlay input,
+    .form-overlay select,
+    .submit-btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+
+/* Kotak untuk bahagian About */
+#About {
+    background-color: #f4f8fd;
+    border: 1px solid #bbdefb;
+    border-radius: 8px;
+    margin: 25px;
+    padding: 20px 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Gambar background untuk section Coach */
+#Coach {
+    background-image: url("coach.jpg");
+    background-position: center;
+    background-size: cover;
+}
